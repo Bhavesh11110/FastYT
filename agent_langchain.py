@@ -2,7 +2,6 @@ from langchain_groq import ChatGroq
 import re
 from langchain_core.output_parsers import StrOutputParser
 from langchain_community.vectorstores import FAISS
-from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_core.runnables import RunnableParallel, RunnablePassthrough, RunnableLambda
 from langchain_classic.retrievers.multi_query import MultiQueryRetriever
 from langchain_chroma import Chroma
