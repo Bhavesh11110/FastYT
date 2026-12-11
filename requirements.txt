@@ -1,0 +1,27 @@
+# LangChain Core
+
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-experimental
+langchain-groq
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Environment Variable Management
+python-dotenv
+
+langchain
+langchain-classic
+langchain-chroma
+langchain-youtube
+
+faiss-cpu
+
+# Machine Learning Utilities
+numpy
+
